@@ -1,0 +1,33 @@
+{
+  "set_id": "307",
+  "age": "9+",
+  "source_file": "307.pdf",
+  "orig_step_count": 6,
+  "parts": [
+    {"orig_step": 1, "ldraw_id": "3001", "part_type": "brick", "w": 6, "d": 4, "h_plates": 3, "color": "BROWN", "loc": [-3.0, 0.0, 0.0], "rot_deg": [0, 0, 0], "part_key": "brick_6x4x3_BROWN"},
+    {"orig_step": 1, "ldraw_id": "3001", "part_type": "brick", "w": 6, "d": 4, "h_plates": 3, "color": "BROWN", "loc": [3.0, 0.0, 0.0], "rot_deg": [0, 0, 0], "part_key": "brick_6x4x3_BROWN"},
+    {"orig_step": 1, "ldraw_id": "3037", "part_type": "slope", "w": 4, "d": 4, "h_plates": 3, "color": "BROWN", "loc": [8.0, 0.0, 0.0], "rot_deg": [0, 0, 0], "part_key": "slope_4x4x3_BROWN"},
+    {"orig_step": 1, "ldraw_id": "3037", "part_type": "slope", "w": 4, "d": 4, "h_plates": 3, "color": "BROWN", "loc": [-8.0, 0.0, 0.0], "rot_deg": [0, 0, 180], "part_key": "slope_4x4x3_BROWN"},
+
+    {"orig_step": 2, "ldraw_id": "3010", "part_type": "brick", "w": 8, "d": 1, "h_plates": 3, "color": "WHITE", "loc": [0.0, -2.5, 3.0], "rot_deg": [0, 0, 0], "part_key": "brick_8x1x3_WHITE"},
+    {"orig_step": 2, "ldraw_id": "3010", "part_type": "brick", "w": 8, "d": 1, "h_plates": 3, "color": "WHITE", "loc": [0.0, 2.5, 3.0], "rot_deg": [0, 0, 0], "part_key": "brick_8x1x3_WHITE"},
+    {"orig_step": 2, "ldraw_id": "3004", "part_type": "brick", "w": 2, "d": 1, "h_plates": 3, "color": "RED", "loc": [-2.0, -2.8, 3.0], "rot_deg": [0, 0, 0], "part_key": "brick_2x1x3_RED"},
+    {"orig_step": 2, "ldraw_id": "3004", "part_type": "brick", "w": 2, "d": 1, "h_plates": 3, "color": "RED", "loc": [2.0, -2.8, 3.0], "rot_deg": [0, 0, 0], "part_key": "brick_2x1x3_RED"},
+
+    {"orig_step": 3, "ldraw_id": "3032", "part_type": "plate", "w": 6, "d": 6, "h_plates": 1, "color": "LIGHT_GRAY", "loc": [0.0, 0.0, 6.0], "rot_deg": [0, 0, 0], "part_key": "plate_6x6x1_LIGHT_GRAY"},
+    {"orig_step": 3, "ldraw_id": "2515", "part_type": "cannon", "w": 4, "d": 2, "h_plates": 4, "color": "RED", "loc": [0.0, 0.0, 7.0], "rot_deg": [0, 0, -90], "part_key": "cannon_4x2x4_RED"},
+    {"orig_step": 3, "ldraw_id": "2546", "part_type": "barrel", "w": 2, "d": 2, "h_plates": 5, "color": "BROWN", "loc": [4.0, -1.5, 7.0], "rot_deg": [0, 0, 0], "part_key": "barrel_2x2x5_BROWN"},
+
+    {"orig_step": 4, "ldraw_id": "60594", "part_type": "window", "w": 4, "d": 1, "h_plates": 9, "color": "YELLOW", "loc": [-5.0, -2.5, 6.0], "rot_deg": [0, 0, 0], "part_key": "window_4x1x9_YELLOW"},
+    {"orig_step": 4, "ldraw_id": "60594", "part_type": "window", "w": 4, "d": 1, "h_plates": 9, "color": "YELLOW", "loc": [-5.0, 2.5, 6.0], "rot_deg": [0, 0, 0], "part_key": "window_4x1x9_YELLOW"},
+    {"orig_step": 4, "ldraw_id": "60616", "part_type": "door", "w": 3, "d": 1, "h_plates": 10, "color": "BROWN", "loc": [-2.5, 0.0, 6.0], "rot_deg": [0, 0, 90], "part_key": "door_3x1x10_BROWN"},
+
+    {"orig_step": 5, "ldraw_id": "3032", "part_type": "plate", "w": 6, "d": 6, "h_plates": 1, "color": "DARK_GRAY", "loc": [-5.0, 0.0, 15.0], "rot_deg": [0, 0, 0], "part_key": "plate_6x6x1_DARK_GRAY"},
+    {"orig_step": 5, "ldraw_id": "3633", "part_type": "fence", "w": 4, "d": 1, "h_plates": 6, "color": "BLACK", "loc": [-5.0, -2.5, 16.0], "rot_deg": [0, 0, 0], "part_key": "fence_4x1x6_BLACK"},
+    {"orig_step": 5, "ldraw_id": "3633", "part_type": "fence", "w": 4, "d": 1, "h_plates": 6, "color": "BLACK", "loc": [-5.0, 2.5, 16.0], "rot_deg": [0, 0, 0], "part_key": "fence_4x1x6_BLACK"},
+
+    {"orig_step": 6, "ldraw_id": "3062b", "part_type": "round_brick", "w": 1, "d": 1, "h_plates": 18, "color": "BLACK", "loc": [1.5, 0.0, 7.0], "rot_deg": [0, 0, 0], "part_key": "round_brick_1x1x18_BLACK"},
+    {"orig_step": 6, "ldraw_id": "2335", "part_type": "flag", "w": 4, "d": 1, "h_plates": 4, "color": "BLACK", "loc": [1.5, 0.0, 25.0], "rot_deg": [0, 0, 0], "part_key": "flag_4x1x4_BLACK"},
+    {"orig_step": 6, "ldraw_id": "3039", "part_type": "slope", "w": 3, "d": 2, "h_plates": 3, "color": "YELLOW", "loc": [7.5, 0.0, 3.5], "rot_deg": [0, 0, 0], "part_key": "slope_3x2x3_YELLOW"}
+  ]
+}
